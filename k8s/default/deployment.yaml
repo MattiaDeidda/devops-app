@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: devops-app
-          image: mdeidda/devops-app:develop
+          image: mdeidda/devops-app:b64e715ff9c415e0e498107b369ae62d3021e71d
           ports:
             - containerPort: 8080
           env:
